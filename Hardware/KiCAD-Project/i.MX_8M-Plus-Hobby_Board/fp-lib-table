@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Coscube-Footprints") (type "KiCad") (uri "/home/coscube/Downloads/Personal Projects/Kicad-Library/Footprints/Coscube-Footprints.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,23 @@
+# Third-party files: large, and not ours to redistribute.
+# Listed with revisions in docs/sources.md so they can be downloaded again.
+/References/
+/Datasheets/
+
+# KiCad local history (its own hidden git repository) and backups
+.history/
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+_autosave-*
+*.autosave
+
+# KiCad per-user window state, lock files and caches
+*.kicad_prl
+*.lck
+fp-info-cache
+\#auto_saved_files\#
+
+# Editor and system files
+*~
+.DS_Store

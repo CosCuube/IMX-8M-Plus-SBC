@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SBC_Power") (type "KiCad") (uri "${KIPRJMOD}/libs/SBC_Power.kicad_sym") (options "") (descr "Rail symbols for this board"))
+)

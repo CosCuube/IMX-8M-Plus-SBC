@@ -2,9 +2,251 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid a83f1a35-b83d-435c-bc14-3466ce13dccd)
+	(uuid "a83f1a35-b83d-435c-bc14-3466ce13dccd")
 	(paper "A4")
 	(lib_symbols)
+	(rectangle
+		(start 15.24 174.69)
+		(end 166.37 181.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1edb1116-7526-41dc-a8b3-2f80b390b76e")
+	)
+	(rectangle
+		(start 15.24 160.69)
+		(end 166.37 167.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "36a8c6ab-1a55-43d0-8895-30feae49940c")
+	)
+	(rectangle
+		(start 15.24 188.69)
+		(end 166.37 195.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6944bc4a-b3b9-4fb3-be83-8d13ad243035")
+	)
+	(rectangle
+		(start 15.24 181.69)
+		(end 166.37 188.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9657ec33-cf69-41a9-917b-6ae6aa2de0e9")
+	)
+	(rectangle
+		(start 15.24 167.69)
+		(end 166.37 174.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cefa52ee-4084-4ae0-801e-0a065edf3033")
+	)
+	(rectangle
+		(start 15.24 153.69)
+		(end 166.37 160.69)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e8f68d9c-9e40-4e21-8225-c837bff9b7c3")
+	)
+	(text "0.1"
+		(exclude_from_sim no)
+		(at 17.24 165.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "07c470d9-b0d2-4721-848a-c69b9bad3047")
+	)
+	(text "Date"
+		(exclude_from_sim no)
+		(at 37.24 158.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "39570f1c-8180-4ed4-8a4b-b3c01c60198b")
+	)
+	(text "REVISION HISTORY"
+		(exclude_from_sim no)
+		(at 15.24 151.13 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(thickness 0.44)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "49fb26fd-62f5-4cc8-9eec-8ad49c9b7013")
+	)
+	(text "${BOARD_DATE}"
+		(exclude_from_sim no)
+		(at 37.24 165.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "73ff3138-b514-4133-ab92-68e8c3d83a0a")
+	)
+	(text "Created from template"
+		(exclude_from_sim no)
+		(at 65.24 165.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f2bad8a-71ed-4d90-a28b-d539bb2e7c88")
+	)
+	(text "Rev"
+		(exclude_from_sim no)
+		(at 17.24 158.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2de4576-eb5a-45c4-8189-0d04194e089c")
+	)
+	(text "Change"
+		(exclude_from_sim no)
+		(at 65.24 158.69 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1dae841-8d3d-4b99-a326-677eb170c52e")
+	)
+	(polyline
+		(pts
+			(xy 63.24 153.69) (xy 63.24 195.69)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(uuid "abe0e844-15d1-4984-8c69-923167900136")
+	)
+	(polyline
+		(pts
+			(xy 35.24 153.69) (xy 35.24 195.69)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(uuid "d3a55701-0703-4998-a374-6c71074b9627")
+	)
+	(sheet
+		(at 130.81 25.4)
+		(size 60.96 115.57)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a78a2a75-1b83-473e-a2e0-ccba69cd9853")
+		(property "Sheetname" "i.MX8M-Plus SOC"
+			(at 130.81 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "i.MX8M-Plus SOC.kicad_sch"
+			(at 130.81 141.5546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 130.81 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "i.MX_8M-Plus-Hobby_Board"
+				(path "/a83f1a35-b83d-435c-bc14-3466ce13dccd"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

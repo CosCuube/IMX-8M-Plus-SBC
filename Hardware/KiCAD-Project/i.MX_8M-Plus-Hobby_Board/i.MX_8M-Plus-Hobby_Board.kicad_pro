@@ -428,11 +428,26 @@
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
-    "top_level_sheets": [],
-    "used_designators": "",
+    "top_level_sheets": [
+      {
+        "filename": "i.MX_8M-Plus-Hobby_Board.kicad_sch",
+        "name": "i.MX_8M-Plus-Hobby_Board",
+        "uuid": "a83f1a35-b83d-435c-bc14-3466ce13dccd"
+      }
+    ],
+    "used_designators": "IC1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "a83f1a35-b83d-435c-bc14-3466ce13dccd",
+      "i.MX_8M-Plus-Hobby_Board"
+    ],
+    [
+      "a78a2a75-1b83-473e-a2e0-ccba69cd9853",
+      "i.MX8M-Plus SOC"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

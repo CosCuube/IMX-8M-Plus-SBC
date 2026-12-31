@@ -435,7 +435,7 @@
         "uuid": "a83f1a35-b83d-435c-bc14-3466ce13dccd"
       }
     ],
-    "used_designators": "IC1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -446,6 +446,26 @@
     [
       "a78a2a75-1b83-473e-a2e0-ccba69cd9853",
       "i.MX8M-Plus SOC"
+    ],
+    [
+      "1146efd7-f195-4dfc-838d-0c8b0b95317f",
+      "i.MX8M_Plus-Power"
+    ],
+    [
+      "3dca310f-f5ea-44f1-883b-6d9a44e590f7",
+      "i.MX8M_Plus-DRAM"
+    ],
+    [
+      "62991b2a-8237-4fb4-bf47-0e168ba66cb7",
+      "i.MX8M_Plus-IO Interface"
+    ],
+    [
+      "9e8e572f-c08e-44ea-978b-28b0330a2752",
+      "i.MX8M_Plus-PHYs"
+    ],
+    [
+      "d92a67db-3d4b-49fe-9869-46d1a5b048f5",
+      "iMX8M-Plus_Clocks"
     ]
   ],
   "text_variables": {},
